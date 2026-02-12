@@ -1,0 +1,708 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - Telefe SD" tvg-logo="http://daleplay.biz:8080/images/772cff44a570f0c7f2b0fdf0803d9842.png" group-title="? ARGENTINA ?",Argentina - Telefe SD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/53225
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - Telefe HD" tvg-logo="http://daleplay.biz:8080/images/772cff44a570f0c7f2b0fdf0803d9842.png" group-title="? ARGENTINA ?",Argentina - Telefe HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/53226
+#EXTINF:-1 tvg-id="309dtv.cl" tvg-name="ZCL• NICK JR (HD)" tvg-logo="http://puntoz.xyz/LOGOS/nick_jrp.png" group-title="? ZAPPING CHILE ?",ZCL• NICK JR (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54428
+#EXTINF:-1 tvg-id="315dtv.cl" tvg-name="ZCL• DISNEY JR (HD)" tvg-logo="http://puntoz.net/LOGOS/disneyjr.png" group-title="? ZAPPING CHILE ?",ZCL• DISNEY JR (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54423
+#EXTINF:-1 tvg-id="330dtv.cl" tvg-name="ZCL• DISCOVERY KIDS (HD)" tvg-logo="http://puntoz.xyz/LOGOS/discoverykidsp.png" group-title="? ZAPPING CHILE ?",ZCL• DISCOVERY KIDS (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54429
+#EXTINF:-1 tvg-id="308dtv.cl" tvg-name="ZCL• NICKELODEON (HD)" tvg-logo="https://i.postimg.cc/yxdZpxXD/nickelodeon.png" group-title="? ZAPPING CHILE ?",ZCL• NICKELODEON (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54420
+#EXTINF:-1 tvg-id="304dtv.cl" tvg-name="ZCL• CARTOON NETWORK (HD)" tvg-logo="http://puntoz.net/LOGOS/cartoonnetworkp.png" group-title="? ZAPPING CHILE ?",ZCL• CARTOON NETWORK (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54424
+#EXTINF:-1 tvg-id="334dtv.cl" tvg-name="ZCL• CARTOONITO (HD)" tvg-logo="http://puntoz.xyz/LOGOS/cartoonitob.png" group-title="? ZAPPING CHILE ?",ZCL• CARTOONITO (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54426
+#EXTINF:-1 tvg-id="312dtv.cl" tvg-name="ZCL• DISNEY CHANNEL (HD)" tvg-logo="http://puntoz.net/LOGOS/disneychannelp.png" group-title="? ZAPPING CHILE ?",ZCL• DISNEY CHANNEL (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54422
+#EXTINF:-1 tvg-id="" tvg-name="ZCL• DREAMWORKS (HD)" tvg-logo="https://i.postimg.cc/8zBzWDM9/dreamworks.png" group-title="? ZAPPING CHILE ?",ZCL• DREAMWORKS (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54436
+#EXTINF:-1 tvg-id="1175dtv.cl" tvg-name="ZCL• ESPN (HD)" tvg-logo="http://puntoz.xyz/LOGOS/espnp.png" group-title="? ZAPPING CHILE ?",ZCL• ESPN (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54413
+#EXTINF:-1 tvg-id="431dtv.cl" tvg-name="ZCL• ESPN 2 (HD)" tvg-logo="http://puntoz.xyz/LOGOS/espn2p.png" group-title="? ZAPPING CHILE ?",ZCL• ESPN 2 (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54414
+#EXTINF:-1 tvg-id="1075dtv.cl" tvg-name="ZCL• ESPN 3 (HD)" tvg-logo="http://puntoz.xyz/LOGOS/espn3p.png" group-title="? ZAPPING CHILE ?",ZCL• ESPN 3 (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54415
+#EXTINF:-1 tvg-id="1620dtv.cl" tvg-name="ZCL• ESPN EXTRA (HD)" tvg-logo="http://puntoz.xyz/LOGOS/espn.extrap.png" group-title="? ZAPPING CHILE ?",ZCL• ESPN EXTRA (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54417
+#EXTINF:-1 tvg-id="608dtv.cl" tvg-name="ZCL• ESPN 4 (HD)" tvg-logo="http://puntoz.xyz/LOGOS/ESPN4B.png" group-title="? ZAPPING CHILE ?",ZCL• ESPN 4 (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54416
+#EXTINF:-1 tvg-id="4399dtv.cl" tvg-name="ZCL• FOX SPORTS 1 (HD)" tvg-logo="http://puntoz.xyz/LOGOS/foxsports1p.png" group-title="? ZAPPING CHILE ?",ZCL• FOX SPORTS 1 (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54410
+#EXTINF:-1 tvg-id="3082dtv.cl" tvg-name="ZCL• FOX SPORTS 2 (HD)" tvg-logo="http://puntoz.xyz/LOGOS/foxsports2p.png" group-title="? ZAPPING CHILE ?",ZCL• FOX SPORTS 2 (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54411
+#EXTINF:-1 tvg-id="3081dtv.cl" tvg-name="ZCL• FOX SPORTS 3 (HD)" tvg-logo="http://puntoz.net/LOGOS/foxsports3p.png" group-title="? ZAPPING CHILE ?",ZCL• FOX SPORTS 3 (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54412
+#EXTINF:-1 tvg-id="637dtv.cl" tvg-name="ZCL• CDO PREMIUM (HD)" tvg-logo="https://i.postimg.cc/8z4D9gRr/cdo.png" group-title="? ZAPPING CHILE ?",ZCL• CDO PREMIUM (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54408
+#EXTINF:-1 tvg-id="272dtv.cl" tvg-name="ZCL• HTV (HD)" tvg-logo="http://puntoz.net/LOGOS/htvp.png" group-title="? ZAPPING CHILE ?",ZCL• HTV (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54503
+#EXTINF:-1 tvg-id="1481dtv.cl" tvg-name="ZCL• HBO (HD)" tvg-logo="http://puntoz.xyz/LOGOS/hbocosubB.png" group-title="? ZAPPING CHILE ?",ZCL• HBO (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54453
+#EXTINF:-1 tvg-id="525dtv.cl" tvg-name="ZCL• HBO 2 (HD)" tvg-logo="http://puntoz.net/LOGOS/hbo2b.png" group-title="? ZAPPING CHILE ?",ZCL• HBO 2 (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54455
+#EXTINF:-1 tvg-id="hbo-family.mx" tvg-name="ZCL• HBO FAMILY (HD)" tvg-logo="http://puntoz.net/LOGOS/hbofamilyb.png" group-title="? ZAPPING CHILE ?",ZCL• HBO FAMILY (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54458
+#EXTINF:-1 tvg-id="526dtv.cl" tvg-name="ZCL• HBO+ (HD)" tvg-logo="http://puntoz.net/LOGOS/HBOMASB.png" group-title="? ZAPPING CHILE ?",ZCL• HBO+ (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54454
+#EXTINF:-1 tvg-id="528dtv.cl" tvg-name="ZCL• HBO SIGNATURE (HD)" tvg-logo="http://puntoz.net/LOGOS/hbosignatureb.png" group-title="? ZAPPING CHILE ?",ZCL• HBO SIGNATURE (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54457
+#EXTINF:-1 tvg-id="541dtv.cl" tvg-name="ZCL• HBO POP (HD)" tvg-logo="http://puntoz.net/LOGOS/hbopopb.png" group-title="? ZAPPING CHILE ?",ZCL• HBO POP (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54460
+#EXTINF:-1 tvg-id="542dtv.cl" tvg-name="ZCL• HBO XTREME (HD)" tvg-logo="http://puntoz.xyz/LOGOS/hboxtreamb.png" group-title="? ZAPPING CHILE ?",ZCL• HBO XTREME (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54459
+#EXTINF:-1 tvg-id="571dtv.cl" tvg-name="ZCL• UNIVERSAL PREMIERE (HD)" tvg-logo="http://puntoz.xyz/LOGOS/universalpremierB.png" group-title="? ZAPPING CHILE ?",ZCL• UNIVERSAL PREMIERE (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54463
+#EXTINF:-1 tvg-id="1572dtv.cl" tvg-name="ZCL• UNIVERSAL CINEMA (HD)" tvg-logo="http://puntoz.xyz/LOGOS/universalcinamaB.png" group-title="? ZAPPING CHILE ?",ZCL• UNIVERSAL CINEMA (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54464
+#EXTINF:-1 tvg-id="1573dtv.cl" tvg-name="ZCL• UNIVERSAL COMEDY (HD)" tvg-logo="http://puntoz.xyz/LOGOS/universalcomedyB.png" group-title="? ZAPPING CHILE ?",ZCL• UNIVERSAL COMEDY (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/54465
+#EXTINF:-1 tvg-id="" tvg-name="Argentina|| TELEFE HD" tvg-logo="https://cdn.mitvstatic.com/channels/ar_telefe_m.png" group-title="? ARGENTINA ?",Argentina|| TELEFE HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61544
+#EXTINF:-1 tvg-id="" tvg-name="Argentina|| Telefe FHD *" tvg-logo="https://cdn.mitvstatic.com/channels/ar_telefe_m.png" group-title="? ARGENTINA ?",Argentina|| Telefe FHD *
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61545
+#EXTINF:-1 tvg-id="" tvg-name="Argentina|| Telefe  (Argentina)" tvg-logo="https://cdn.mitvstatic.com/channels/ee087e31-a99a-4bcd-a2ea-411028f12a48_m.jpg" group-title="? ARGENTINA ?",Argentina|| Telefe  (Argentina)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61546
+#EXTINF:-1 tvg-id="" tvg-name="Argentina|| TELEFE  :)" tvg-logo="https://cdn.mitvstatic.com/channels/ar_telefe_m.png" group-title="? ARGENTINA ?",Argentina|| TELEFE  :)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61547
+#EXTINF:-1 tvg-id="" tvg-name="TelefeHD" tvg-logo="" group-title="? ARGENTINA ?",TelefeHD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61548
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Telefe HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png" group-title="? ARGENTINA ?",ARG: Telefe HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61549
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Telefe HD (E)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png" group-title="? ARGENTINA ?",ARG: Telefe HD (E)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61550
+#EXTINF:-1 tvg-id="" tvg-name="ARG | AMÃ©RICA TV" tvg-logo="http://svtv.xyz/nologo.png" group-title="? ARGENTINA ?",ARG | AMÃ©RICA TV
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61551
+#EXTINF:-1 tvg-id="" tvg-name="ARG: America TV HD (DTV)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png" group-title="? ARGENTINA ?",ARG: America TV HD (DTV)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61552
+#EXTINF:-1 tvg-id="" tvg-name="ARG: America TV FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png" group-title="? ARGENTINA ?",ARG: America TV FHD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61553
+#EXTINF:-1 tvg-id="" tvg-name="ARG | 5RTV SANTA FE" tvg-logo="http://serviciosvisuales.ga:25461/images/7581131280791f83ed11284a39605542.jpg" group-title="? ARGENTINA ?",ARG | 5RTV SANTA FE
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61554
+#EXTINF:-1 tvg-id="" tvg-name="ARG | 5RTV SANTA FE" tvg-logo="http://serviciosvisuales.ga:25461/images/7581131280791f83ed11284a39605542.jpg" group-title="? ARGENTINA ?",ARG | 5RTV SANTA FE
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61555
+#EXTINF:-1 tvg-id="" tvg-name="ARG | 5TV CORRIENTES" tvg-logo="http://serviciosvisuales.ga:25461/images/eb496f80856c37029f763fb4ef472b4e.png" group-title="? ARGENTINA ?",ARG | 5TV CORRIENTES
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61556
+#EXTINF:-1 tvg-id="" tvg-name="ARG | 5TV (CORRIENTES) (480P)" tvg-logo="http://svtv.xyz:8000/images/eb496f80856c37029f763fb4ef472b4e.png" group-title="? ARGENTINA ?",ARG | 5TV (CORRIENTES) (480P)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61557
+#EXTINF:-1 tvg-id="" tvg-name="ARG | CANAL 26 FHD" tvg-logo="http://svtv.xyz/nologo.png" group-title="? ARGENTINA ?",ARG | CANAL 26 FHD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61558
+#EXTINF:-1 tvg-id="" tvg-name="ARG | CANAL 26" tvg-logo="http://serviciosvisuales.ga:25461/images/eccbc87e4b5ce2fe28308fd9f2a7baf3.png" group-title="? ARGENTINA ?",ARG | CANAL 26
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61559
+#EXTINF:-1 tvg-id="" tvg-name="ARG | EL TRECE" tvg-logo="http://svtv.xyz/nologo.png" group-title="? ARGENTINA ?",ARG | EL TRECE
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61560
+#EXTINF:-1 tvg-id="" tvg-name="*ARG_SD:AMERICA TV" tvg-logo="" group-title="? ARGENTINA ?",*ARG_SD:AMERICA TV
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61561
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Cronica TV SD" tvg-logo="https://pbs.twimg.com/profile_images/1477725477850783750/DVygjO5R_400x400.jpg" group-title="? ARGENTINA ?",ARG: Cronica TV SD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61562
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Cronica TV HD" tvg-logo="https://pbs.twimg.com/profile_images/1477725477850783750/DVygjO5R_400x400.jpg" group-title="? ARGENTINA ?",ARG: Cronica TV HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61563
+#EXTINF:-1 tvg-id="" tvg-name="ARG: TN HD" tvg-logo="https://www.adlatina.com/uploads/img/fotoNoticiaG41296.jpg" group-title="? ARGENTINA ?",ARG: TN HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61564
+#EXTINF:-1 tvg-id="" tvg-name="ARG: TN FHD" tvg-logo="https://www.adlatina.com/uploads/img/fotoNoticiaG41296.jpg" group-title="? ARGENTINA ?",ARG: TN FHD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61565
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Television Publica HD" tvg-logo="https://seeklogo.com/images/T/television-publica-argentina-logo-ED8C948CF8-seeklogo.com.png" group-title="? ARGENTINA ?",ARG: Television Publica HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61566
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Television Publica FHD" tvg-logo="https://seeklogo.com/images/T/television-publica-argentina-logo-ED8C948CF8-seeklogo.com.png" group-title="? ARGENTINA ?",ARG: Television Publica FHD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61567
+#EXTINF:-1 tvg-id="" tvg-name="ARG: El Nueve HD" tvg-logo="https://www.seekpng.com/png/full/345-3453836_ar-canal-9-el-nueve-el-nueve-logo.png" group-title="? ARGENTINA ?",ARG: El Nueve HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61568
+#EXTINF:-1 tvg-id="" tvg-name="ARG: El Nueve FHD" tvg-logo="https://www.seekpng.com/png/full/345-3453836_ar-canal-9-el-nueve-el-nueve-logo.png" group-title="? ARGENTINA ?",ARG: El Nueve FHD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61569
+#EXTINF:-1 tvg-id="" tvg-name="ARG: A24 HD" tvg-logo="https://forounivers.com/uploads/monthly_2021_08/large_A24.png.abce3e334e38128090fcc84237346b40.png" group-title="? ARGENTINA ?",ARG: A24 HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61570
+#EXTINF:-1 tvg-id="" tvg-name="ARG: A24 HD (DTV)" tvg-logo="https://forounivers.com/uploads/monthly_2021_08/large_A24.png.abce3e334e38128090fcc84237346b40.png" group-title="? ARGENTINA ?",ARG: A24 HD (DTV)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61571
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Canal 4 Jujuy" tvg-logo="https://static-c4-1.s3.amazonaws.com/assets/img/logos/canalcuatro-logo-500x500.png" group-title="? ARGENTINA ?",ARG: Canal 4 Jujuy
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61573
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Canal 4 Posadas" tvg-logo="http://fanc.tmsimg.com/assets/s75990_ll_h3_ac.png" group-title="? ARGENTINA ?",ARG: Canal 4 Posadas
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61574
+#EXTINF:-1 tvg-id="" tvg-name="ARG: RTN Neuquen" tvg-logo="https://www.rtnweb.gob.ar/wp-content/uploads/2017/04/LOGO-RTN-Web.png" group-title="? ARGENTINA ?",ARG: RTN Neuquen
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61575
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Telemax" tvg-logo="http://fanc.tmsimg.com/assets/s77602_ll_h3_aa.png" group-title="? ARGENTINA ?",ARG: Telemax
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61576
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Magazine SD" tvg-logo="http://fanc.tmsimg.com/assets/s16878_ll_h3_ab.png" group-title="? ARGENTINA ?",ARG: Magazine SD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61577
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Magazine HD" tvg-logo="http://fanc.tmsimg.com/assets/s16878_ll_h3_ab.png" group-title="? ARGENTINA ?",ARG: Magazine HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61578
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Argentisima SD" tvg-logo="https://argentinisimatv.com.ar/wp-content/uploads/2017/09/logo.png" group-title="? ARGENTINA ?",ARG: Argentisima SD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61579
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Argentisima HD" tvg-logo="https://argentinisimatv.com.ar/wp-content/uploads/2017/09/logo.png" group-title="? ARGENTINA ?",ARG: Argentisima HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61580
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Canal de la Ciudad SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/Logo_Canal_de_la_Ciudad.png" group-title="? ARGENTINA ?",ARG: Canal de la Ciudad SD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61581
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Canal de la Ciudad HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/Logo_Canal_de_la_Ciudad.png" group-title="? ARGENTINA ?",ARG: Canal de la Ciudad HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61582
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Cronica TV SD" tvg-logo="https://pbs.twimg.com/profile_images/1477725477850783750/DVygjO5R_400x400.jpg" group-title="? ARGENTINA ?",ARG: Cronica TV SD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61583
+#EXTINF:-1 tvg-id="" tvg-name="ARG: Cronica TV HD" tvg-logo="https://pbs.twimg.com/profile_images/1477725477850783750/DVygjO5R_400x400.jpg" group-title="? ARGENTINA ?",ARG: Cronica TV HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/61584
+#EXTINF:-1 tvg-id="" tvg-name="ES | DAZN 1 FHD" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-dazn-1-es-2510.png" group-title="? ESPAÑA DAZN ?",ES | DAZN 1 FHD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/12361
+#EXTINF:-1 tvg-id="" tvg-name="ES | DAZN 2 FHD" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-dazn-2-es-2511.png" group-title="? ESPAÑA DAZN ?",ES | DAZN 2 FHD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/12362
+#EXTINF:-1 tvg-id="" tvg-name="ES | DAZN 3" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-dazn-3-es-2524.png" group-title="? ESPAÑA DAZN ?",ES | DAZN 3
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/12364
+#EXTINF:-1 tvg-id="" tvg-name="ES | DAZN 4 FHD" tvg-logo="https://img.sport-tv-guide.live/images/stations/a2525.png" group-title="? ESPAÑA DAZN ?",ES | DAZN 4 FHD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/12363
+#EXTINF:-1 tvg-id="" tvg-name="DEP• TNT SPORTS AR (HD) »1«" tvg-logo="https://logodownload.org/wp-content/uploads/2021/01/tnt-sports-logo.png" group-title="? DEPORTES LATINOS ?",DEP• TNT SPORTS AR (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/459
+#EXTINF:-1 tvg-id="" tvg-name="DEP• TNT SPORTS AR (HD) »2«" tvg-logo="https://logodownload.org/wp-content/uploads/2021/01/tnt-sports-logo.png" group-title="? DEPORTES LATINOS ?",DEP• TNT SPORTS AR (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/460
+#EXTINF:-1 tvg-id="" tvg-name="DEP• TNT SPORTS AR (HD) »3«" tvg-logo="https://logodownload.org/wp-content/uploads/2021/01/tnt-sports-logo.png" group-title="? DEPORTES LATINOS ?",DEP• TNT SPORTS AR (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/461
+#EXTINF:-1 tvg-id="" tvg-name="DEP• TYC SPORTS AR (HD) »1«" tvg-logo="https://i.postimg.cc/YSSq7fVJ/tycsports.png" group-title="? DEPORTES LATINOS ?",DEP• TYC SPORTS AR (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/554
+#EXTINF:-1 tvg-id="" tvg-name="DEP• TYC SPORTS AR (HD) »2«" tvg-logo="https://i.postimg.cc/YSSq7fVJ/tycsports.png" group-title="? DEPORTES LATINOS ?",DEP• TYC SPORTS AR (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/462
+#EXTINF:-1 tvg-id="" tvg-name="DEP• TYC SPORTS AR (HD) »3«" tvg-logo="https://i.postimg.cc/YSSq7fVJ/tycsports.png" group-title="? DEPORTES LATINOS ?",DEP• TYC SPORTS AR (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/555
+#EXTINF:-1 tvg-id="" tvg-name="DEP• CDO BASICO CL (HD) »1«" tvg-logo="https://www.lyngsat.com/logo/tv/cc/cdo_cl_basico.png" group-title="? DEPORTES LATINOS ?",DEP• CDO BASICO CL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/74106
+#EXTINF:-1 tvg-id="" tvg-name="DEP• CDO PREMIUM CL (HD) »1«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/48/CDO_Premium.png" group-title="? DEPORTES LATINOS ?",DEP• CDO PREMIUM CL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/26000
+#EXTINF:-1 tvg-id="" tvg-name="DEP• CDO PREMIUM CL (HD) »2«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/48/CDO_Premium.png" group-title="? DEPORTES LATINOS ?",DEP• CDO PREMIUM CL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/25999
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN CL (HD) »1«" tvg-logo="https://i.postimg.cc/KvFR3FLr/espn.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN CL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/501
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN CL (HD) »2«" tvg-logo="https://i.postimg.cc/KvFR3FLr/espn.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN CL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/502
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN AR (HD) »1«" tvg-logo="https://i.postimg.cc/KvFR3FLr/espn.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN AR (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/518
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN AR (HD) »2«" tvg-logo="https://i.postimg.cc/KvFR3FLr/espn.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN AR (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/520
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN LAT (HD) »1«" tvg-logo="https://i.postimg.cc/KvFR3FLr/espn.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN LAT (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/522
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN LAT (HD) »2«" tvg-logo="https://i.postimg.cc/KvFR3FLr/espn.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN LAT (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/524
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN MX (HD) »1«" tvg-logo="https://i.postimg.cc/KvFR3FLr/espn.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN MX (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/519
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN MX (HD) »2«" tvg-logo="https://i.postimg.cc/KvFR3FLr/espn.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN MX (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/521
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN MX (HD) »3«" tvg-logo="https://i.postimg.cc/KvFR3FLr/espn.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN MX (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/523
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 2 CL (HD) »1«" tvg-logo="https://i.postimg.cc/v82q167s/ESPN2.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 2 CL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/452
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 2 CL (HD) »2«" tvg-logo="https://i.postimg.cc/v82q167s/ESPN2.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 2 CL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/503
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 2 CL (HD) »3«" tvg-logo="https://i.postimg.cc/v82q167s/ESPN2.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 2 CL (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/504
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 2 AR (HD) »1«" tvg-logo="https://i.postimg.cc/v82q167s/ESPN2.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 2 AR (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/506
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 2 AR (HD) »2«" tvg-logo="https://i.postimg.cc/v82q167s/ESPN2.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 2 AR (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/507
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 2 LAT (HD) »1«" tvg-logo="https://i.postimg.cc/v82q167s/ESPN2.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 2 LAT (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/508
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 2 LAT (HD) »2«" tvg-logo="https://i.postimg.cc/v82q167s/ESPN2.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 2 LAT (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/510
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 2 MX (HD) »1«" tvg-logo="https://i.postimg.cc/v82q167s/ESPN2.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 2 MX (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/505
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 2 MX (HD) »2«" tvg-logo="https://i.postimg.cc/v82q167s/ESPN2.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 2 MX (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/509
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 3 CL (HD)" tvg-logo="https://i.postimg.cc/y8DMj3Cm/espn3.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 3 CL (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/512
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 3 AR (HD)" tvg-logo="https://i.postimg.cc/y8DMj3Cm/espn3.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 3 AR (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/513
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 3 LAT (HD)" tvg-logo="https://i.postimg.cc/y8DMj3Cm/espn3.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 3 LAT (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/514
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 3 MX (HD)" tvg-logo="https://i.postimg.cc/y8DMj3Cm/espn3.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 3 MX (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/511
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 4 LAT (HD)" tvg-logo="https://i.ibb.co/xC9P0T3/ESPN-4-logo-svg.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 4 LAT (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/517
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 4 MX (HD) »1«" tvg-logo="https://i.ibb.co/xC9P0T3/ESPN-4-logo-svg.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 4 MX (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/515
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 4 MX (HD) »2«" tvg-logo="https://i.ibb.co/xC9P0T3/ESPN-4-logo-svg.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 4 MX (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/516
+#EXTINF:-1 tvg-id="" tvg-name="DEP• FOX SPORTS 1 AR (HD) »1«" tvg-logo="https://i.ibb.co/4s0Ht69/Logo-Fox-Sports-Argentina-2023.png" group-title="? DEPORTES LATINOS ?",DEP• FOX SPORTS 1 AR (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/456
+#EXTINF:-1 tvg-id="" tvg-name="DEP• FOX SPORTS 1 AR (HD) »2«" tvg-logo="https://i.ibb.co/4s0Ht69/Logo-Fox-Sports-Argentina-2023.png" group-title="? DEPORTES LATINOS ?",DEP• FOX SPORTS 1 AR (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/457
+#EXTINF:-1 tvg-id="" tvg-name="DEP• FOX SPORTS 1 AR (HD) »3«" tvg-logo="https://i.ibb.co/4s0Ht69/Logo-Fox-Sports-Argentina-2023.png" group-title="? DEPORTES LATINOS ?",DEP• FOX SPORTS 1 AR (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/458
+#EXTINF:-1 tvg-id="" tvg-name="DEP• FOX SPORTS 1 AR (HD) »4«" tvg-logo="https://i.ibb.co/4s0Ht69/Logo-Fox-Sports-Argentina-2023.png" group-title="? DEPORTES LATINOS ?",DEP• FOX SPORTS 1 AR (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/525
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 5 (HD) »1«" tvg-logo="https://i.ibb.co/g4Nd3fs/ESPN-5-logo-svg.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 5 (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/526
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 5 (HD) »2«" tvg-logo="https://i.ibb.co/g4Nd3fs/ESPN-5-logo-svg.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 5 (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/527
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 5 (HD) »3«" tvg-logo="https://i.ibb.co/g4Nd3fs/ESPN-5-logo-svg.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 5 (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/528
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 5 (HD) »4«" tvg-logo="https://i.ibb.co/g4Nd3fs/ESPN-5-logo-svg.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 5 (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/541
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN PREMIUM (HD) »1«" tvg-logo="https://i.ibb.co/M57Q0Kv/espn-premium2.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN PREMIUM (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/542
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN PREMIUM (HD) »2«" tvg-logo="https://i.ibb.co/M57Q0Kv/espn-premium2.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN PREMIUM (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/543
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN PREMIUM (HD) »3«" tvg-logo="https://i.ibb.co/M57Q0Kv/espn-premium2.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN PREMIUM (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/544
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN PREMIUM (HD) »4«" tvg-logo="https://i.ibb.co/M57Q0Kv/espn-premium2.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN PREMIUM (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/545
+#EXTINF:-1 tvg-id="" tvg-name="DEP• FOX SPORTS 1 MX (HD) »1«" tvg-logo="https://i.postimg.cc/W1hpgyH4/fox1.png" group-title="? DEPORTES LATINOS ?",DEP• FOX SPORTS 1 MX (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/540
+#EXTINF:-1 tvg-id="" tvg-name="DEP• FOX SPORTS 1 MX (HD) »2«" tvg-logo="https://i.postimg.cc/W1hpgyH4/fox1.png" group-title="? DEPORTES LATINOS ?",DEP• FOX SPORTS 1 MX (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/534
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 7 (HD) »1«" tvg-logo="https://i.ibb.co/dLvzCJR/ESPN-7-logo-svg.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 7 (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/453
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 7 (HD) »2«" tvg-logo="https://i.ibb.co/dLvzCJR/ESPN-7-logo-svg.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 7 (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/454
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 7 (HD) »3«" tvg-logo="https://i.ibb.co/dLvzCJR/ESPN-7-logo-svg.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 7 (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/530
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 7 (HD) »4«" tvg-logo="https://i.ibb.co/dLvzCJR/ESPN-7-logo-svg.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 7 (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/532
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 7 (HD) »5«" tvg-logo="https://i.ibb.co/dLvzCJR/ESPN-7-logo-svg.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 7 (HD) »5«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/533
+#EXTINF:-1 tvg-id="" tvg-name="DEP• FOX SPORTS 2 MX (HD) »1«" tvg-logo="https://i.postimg.cc/d01285jt/fox2.png" group-title="? DEPORTES LATINOS ?",DEP• FOX SPORTS 2 MX (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/529
+#EXTINF:-1 tvg-id="" tvg-name="DEP• FOX SPORTS 2 MX (HD) »2«" tvg-logo="https://i.postimg.cc/d01285jt/fox2.png" group-title="? DEPORTES LATINOS ?",DEP• FOX SPORTS 2 MX (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/531
+#EXTINF:-1 tvg-id="" tvg-name="DEP• FOX SPORTS 2 MX (HD) »3«" tvg-logo="https://i.postimg.cc/d01285jt/fox2.png" group-title="? DEPORTES LATINOS ?",DEP• FOX SPORTS 2 MX (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/535
+#EXTINF:-1 tvg-id="" tvg-name="DEP• FOX SPORTS 3 AR (HD) »1«" tvg-logo="https://i.postimg.cc/bv5qJvvN/fox3.png" group-title="? DEPORTES LATINOS ?",DEP• FOX SPORTS 3 AR (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/455
+#EXTINF:-1 tvg-id="" tvg-name="DEP• FOX SPORTS 3 AR (HD) »2«" tvg-logo="https://i.postimg.cc/bv5qJvvN/fox3.png" group-title="? DEPORTES LATINOS ?",DEP• FOX SPORTS 3 AR (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/537
+#EXTINF:-1 tvg-id="" tvg-name="DEP• FOX SPORTS 3 AR (HD) »3«" tvg-logo="https://i.postimg.cc/bv5qJvvN/fox3.png" group-title="? DEPORTES LATINOS ?",DEP• FOX SPORTS 3 AR (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/538
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 6 (HD) »1«" tvg-logo="https://i.ibb.co/2cNtqyf/ESPN-6-logo-svg.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 6 (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/539
+#EXTINF:-1 tvg-id="" tvg-name="DEP• ESPN 6 (HD) »2«" tvg-logo="https://i.ibb.co/2cNtqyf/ESPN-6-logo-svg.png" group-title="? DEPORTES LATINOS ?",DEP• ESPN 6 (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/536
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS CL (HD) »1«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS CL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/481
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS CL (HD) »2«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS CL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/465
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS CL (HD) »3«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS CL (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/484
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS AR (HD) »1«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS AR (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/480
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS AR (HD) »2«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS AR (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/483
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS CO (HD) »1«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS CO (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/482
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS CO (HD) »2«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS CO (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/485
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS PE (HD)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS PE (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/479
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS 2 CL (HD) »1«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/DirecTV_Sports_2_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS 2 CL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/464
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS 2 CL (HD) »2«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/DirecTV_Sports_2_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS 2 CL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/478
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS 2 CL (HD) »3«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/DirecTV_Sports_2_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS 2 CL (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/475
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS 2 AR (HD) »1«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/DirecTV_Sports_2_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS 2 AR (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/473
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS 2 AR (HD) »2«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/DirecTV_Sports_2_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS 2 AR (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/474
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS 2 CO (HD)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/DirecTV_Sports_2_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS 2 CO (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/476
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS 2 PE (HD)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/DirecTV_Sports_2_Latin_America_%282018%29.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS 2 PE (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/477
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS+ CL (HD) »1«" tvg-logo="https://i.postimg.cc/7Lb92ddX/directvsports.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS+ CL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/472
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS+ CL (HD) »2«" tvg-logo="https://i.postimg.cc/7Lb92ddX/directvsports.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS+ CL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/469
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS+ AR (HD) »1«" tvg-logo="https://i.postimg.cc/7Lb92ddX/directvsports.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS+ AR (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/467
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS+ AR (HD) »2«" tvg-logo="https://i.postimg.cc/7Lb92ddX/directvsports.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS+ AR (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/466
+#EXTINF:-1 tvg-id="" tvg-name="DEP• DIRECTV SPORTS+ AR (HD) »3«" tvg-logo="https://i.postimg.cc/7Lb92ddX/directvsports.png" group-title="? DEPORTES LATINOS ?",DEP• DIRECTV SPORTS+ AR (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/468
+#EXTINF:-1 tvg-id="I5.87004.schedulesdirect.org" tvg-name="C/S• A&E (HD) »1«" tvg-logo="https://i.ibb.co/6tb3kYR/CineAyE.jpg" group-title="? CINE & SERIES ?",C/S• A&E (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/100
+#EXTINF:-1 tvg-id="a-e-mundo.mx" tvg-name="C/S• A&E (HD) »2«" tvg-logo="https://i.ibb.co/6tb3kYR/CineAyE.jpg" group-title="? CINE & SERIES ?",C/S• A&E (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/101
+#EXTINF:-1 tvg-id="a-e-mundo.mx" tvg-name="C/S• A&E (HD) »3«" tvg-logo="https://i.ibb.co/6tb3kYR/CineAyE.jpg" group-title="? CINE & SERIES ?",C/S• A&E (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/102
+#EXTINF:-1 tvg-id="207dtv.cl" tvg-name="C/S• A&E (HD) »4«" tvg-logo="https://i.ibb.co/6tb3kYR/CineAyE.jpg" group-title="? CINE & SERIES ?",C/S• A&E (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/103
+#EXTINF:-1 tvg-id="210dtv.cl" tvg-name="C/S• AMC (HD) »1«" tvg-logo="https://i.ibb.co/m8Txm1X/AMCHD.jpg" group-title="? CINE & SERIES ?",C/S• AMC (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/104
+#EXTINF:-1 tvg-id="amc.mx" tvg-name="C/S• AMC (HD) »2«" tvg-logo="https://i.ibb.co/m8Txm1X/AMCHD.jpg" group-title="? CINE & SERIES ?",C/S• AMC (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/105
+#EXTINF:-1 tvg-id="amc.mx" tvg-name="C/S• AMC (HD) »3«" tvg-logo="https://i.ibb.co/m8Txm1X/AMCHD.jpg" group-title="? CINE & SERIES ?",C/S• AMC (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/106
+#EXTINF:-1 tvg-id="209dtv.cl" tvg-name="C/S• AXN (HD) »1«" tvg-logo="https://i.ibb.co/NZ66vJS/AXNHD.jpg" group-title="? CINE & SERIES ?",C/S• AXN (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/107
+#EXTINF:-1 tvg-id="209dtv.cl" tvg-name="C/S• AXN (HD) »2«" tvg-logo="https://i.ibb.co/NZ66vJS/AXNHD.jpg" group-title="? CINE & SERIES ?",C/S• AXN (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/108
+#EXTINF:-1 tvg-id="209dtv.cl" tvg-name="C/S• AXN (HD) »3«" tvg-logo="https://i.ibb.co/NZ66vJS/AXNHD.jpg" group-title="? CINE & SERIES ?",C/S• AXN (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/109
+#EXTINF:-1 tvg-id="514dtv.cl" tvg-name="C/S• CINE LATINO (HD) »1«" tvg-logo="https://i.ibb.co/HgyMDvV/CINELATINO.jpg" group-title="? CINE & SERIES ?",C/S• CINE LATINO (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/110
+#EXTINF:-1 tvg-id="514dtv.cl" tvg-name="C/S• CINE LATINO (HD) »2«" tvg-logo="https://i.ibb.co/HgyMDvV/CINELATINO.jpg" group-title="? CINE & SERIES ?",C/S• CINE LATINO (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/111
+#EXTINF:-1 tvg-id="507dtv.co" tvg-name="C/S• CINE CANAL (HD) »1«" tvg-logo="https://i.ibb.co/S0h94pk/CINECANAL.jpg" group-title="? CINE & SERIES ?",C/S• CINE CANAL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/112
+#EXTINF:-1 tvg-id="507dtv.ar" tvg-name="C/S• CINE CANAL (HD) »2«" tvg-logo="https://i.ibb.co/S0h94pk/CINECANAL.jpg" group-title="? CINE & SERIES ?",C/S• CINE CANAL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/113
+#EXTINF:-1 tvg-id="507dtv.ar" tvg-name="C/S• CINE CANAL (HD) »3«" tvg-logo="https://i.ibb.co/S0h94pk/CINECANAL.jpg" group-title="? CINE & SERIES ?",C/S• CINE CANAL (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/114
+#EXTINF:-1 tvg-id="" tvg-name="C/S• CINE CANAL (HD) »4«" tvg-logo="https://i.ibb.co/S0h94pk/CINECANAL.jpg" group-title="? CINE & SERIES ?",C/S• CINE CANAL (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/115
+#EXTINF:-1 tvg-id="" tvg-name="C/S• CINE DINAMITA (HD) »1«" tvg-logo="https://i.ibb.co/X7HbkNy/CINEDINAMITA.jpg" group-title="? CINE & SERIES ?",C/S• CINE DINAMITA (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/116
+#EXTINF:-1 tvg-id="" tvg-name="C/S• CINE DINAMITA (HD) »2«" tvg-logo="https://i.ibb.co/X7HbkNy/CINEDINAMITA.jpg" group-title="? CINE & SERIES ?",C/S• CINE DINAMITA (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/117
+#EXTINF:-1 tvg-id="" tvg-name="C/S• CINEMAX (HD) »1«" tvg-logo="https://i.ibb.co/xjsQJ2P/CINEMAX.jpg" group-title="? CINE & SERIES ?",C/S• CINEMAX (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/118
+#EXTINF:-1 tvg-id="1509dtv.cl" tvg-name="C/S• CINEMAX (HD) »2«" tvg-logo="https://i.ibb.co/xjsQJ2P/CINEMAX.jpg" group-title="? CINE & SERIES ?",C/S• CINEMAX (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/119
+#EXTINF:-1 tvg-id="1513dtv.cl" tvg-name="C/S• DHE (HD) »1«" tvg-logo="https://i.ibb.co/FW2yCV3/DHD.jpg" group-title="? CINE & SERIES ?",C/S• DHE (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/121
+#EXTINF:-1 tvg-id="1513dtv.cl" tvg-name="C/S• DHE (HD) »2«" tvg-logo="https://i.ibb.co/FW2yCV3/DHD.jpg" group-title="? CINE & SERIES ?",C/S• DHE (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/122
+#EXTINF:-1 tvg-id="1513dtv.cl" tvg-name="C/S• DHE (HD) »3«" tvg-logo="https://i.ibb.co/FW2yCV3/DHD.jpg" group-title="? CINE & SERIES ?",C/S• DHE (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/123
+#EXTINF:-1 tvg-id="217dtv.cl" tvg-name="C/S• FX (HD) »1«" tvg-logo="https://i.ibb.co/hs5pPQB/FXHD.jpg" group-title="? CINE & SERIES ?",C/S• FX (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/124
+#EXTINF:-1 tvg-id="217dtv.cl" tvg-name="C/S• FX (HD) »2«" tvg-logo="https://i.ibb.co/hs5pPQB/FXHD.jpg" group-title="? CINE & SERIES ?",C/S• FX (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/125
+#EXTINF:-1 tvg-id="217dtv.cl" tvg-name="C/S• FX (HD) »3«" tvg-logo="https://i.ibb.co/hs5pPQB/FXHD.jpg" group-title="? CINE & SERIES ?",C/S• FX (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/126
+#EXTINF:-1 tvg-id="1503dtv.cl" tvg-name="C/S• GOLDEN (HD) »1«" tvg-logo="https://i.ibb.co/TP1rVyx/GOLDEN.jpg" group-title="? CINE & SERIES ?",C/S• GOLDEN (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/127
+#EXTINF:-1 tvg-id="517dtv.cl" tvg-name="C/S• GOLDEN (HD) »2«" tvg-logo="https://i.ibb.co/TP1rVyx/GOLDEN.jpg" group-title="? CINE & SERIES ?",C/S• GOLDEN (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/128
+#EXTINF:-1 tvg-id="1503dtv.cl" tvg-name="C/S• GOLDEN (HD) »3«" tvg-logo="https://i.ibb.co/TP1rVyx/GOLDEN.jpg" group-title="? CINE & SERIES ?",C/S• GOLDEN (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/129
+#EXTINF:-1 tvg-id="hbo-2.mx" tvg-name="C/S• HBO 2 (HD) »1«" tvg-logo="https://i.ibb.co/0XZg6R7/HBO2.jpg" group-title="? CINE & SERIES ?",C/S• HBO 2 (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/131
+#EXTINF:-1 tvg-id="525dtv.cl" tvg-name="C/S• HBO 2 (HD) »2«" tvg-logo="https://i.ibb.co/0XZg6R7/HBO2.jpg" group-title="? CINE & SERIES ?",C/S• HBO 2 (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/132
+#EXTINF:-1 tvg-id="hbo-2.mx" tvg-name="C/S• HBO 2 (HD) »3«" tvg-logo="https://i.ibb.co/0XZg6R7/HBO2.jpg" group-title="? CINE & SERIES ?",C/S• HBO 2 (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/133
+#EXTINF:-1 tvg-id="hbo-2.mx" tvg-name="C/S• HBO 2 (HD) »4«" tvg-logo="https://i.ibb.co/0XZg6R7/HBO2.jpg" group-title="? CINE & SERIES ?",C/S• HBO 2 (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/134
+#EXTINF:-1 tvg-id="hbo-family.mx" tvg-name="C/S• HBO FAMILY (HD) »1«" tvg-logo="https://i.ibb.co/88mbrNn/HBOFAMILY.jpg" group-title="? CINE & SERIES ?",C/S• HBO FAMILY (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/135
+#EXTINF:-1 tvg-id="hbo-family.mx" tvg-name="C/S• HBO FAMILY (HD) »2«" tvg-logo="https://i.ibb.co/88mbrNn/HBOFAMILY.jpg" group-title="? CINE & SERIES ?",C/S• HBO FAMILY (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/136
+#EXTINF:-1 tvg-id="hbo-family.mx" tvg-name="C/S• HBO FAMILY (HD) »3«" tvg-logo="https://i.ibb.co/88mbrNn/HBOFAMILY.jpg" group-title="? CINE & SERIES ?",C/S• HBO FAMILY (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/137
+#EXTINF:-1 tvg-id="hbo-family.mx" tvg-name="C/S• HBO FAMILY (HD) »4«" tvg-logo="https://i.ibb.co/88mbrNn/HBOFAMILY.jpg" group-title="? CINE & SERIES ?",C/S• HBO FAMILY (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/138
+#EXTINF:-1 tvg-id="hbo-oeste.mx" tvg-name="C/S• HBO (HD) »2«" tvg-logo="https://i.ibb.co/h1QwfKd/HBO.jpg" group-title="? CINE & SERIES ?",C/S• HBO (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/139
+#EXTINF:-1 tvg-id="hbo-oeste.mx" tvg-name="C/S• HBO (HD) »3«" tvg-logo="https://i.ibb.co/h1QwfKd/HBO.jpg" group-title="? CINE & SERIES ?",C/S• HBO (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/140
+#EXTINF:-1 tvg-id="hbo-oeste.mx" tvg-name="C/S• HBO (HD) »4«" tvg-logo="https://i.ibb.co/h1QwfKd/HBO.jpg" group-title="? CINE & SERIES ?",C/S• HBO (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/141
+#EXTINF:-1 tvg-id="540dtv.cl" tvg-name="C/S• HBO MUNDI (HD)" tvg-logo="https://i.ibb.co/Hg50ZZ4/HBOMUNDI.jpg" group-title="? CINE & SERIES ?",C/S• HBO MUNDI (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/142
+#EXTINF:-1 tvg-id="526dtv.cl" tvg-name="C/S• HBO PLUS (HD) »2«" tvg-logo="https://i.ibb.co/42KnfJN/HBOPLUS.jpg" group-title="? CINE & SERIES ?",C/S• HBO PLUS (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/144
+#EXTINF:-1 tvg-id="I360.34725.schedulesdirect.org" tvg-name="C/S• HBO PLUS (HD) »3«" tvg-logo="https://i.ibb.co/42KnfJN/HBOPLUS.jpg" group-title="? CINE & SERIES ?",C/S• HBO PLUS (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/145
+#EXTINF:-1 tvg-id="I360.34725.schedulesdirect.org" tvg-name="C/S• HBO PLUS (HD) »4«" tvg-logo="https://i.ibb.co/42KnfJN/HBOPLUS.jpg" group-title="? CINE & SERIES ?",C/S• HBO PLUS (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/146
+#EXTINF:-1 tvg-id="I362.68301.schedulesdirect.org" tvg-name="C/S• HBO POP (HD) »1«" tvg-logo="https://i.ibb.co/VQLsWDt/HBOPOP.jpg" group-title="? CINE & SERIES ?",C/S• HBO POP (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/147
+#EXTINF:-1 tvg-id="I362.68301.schedulesdirect.org" tvg-name="C/S• HBO POP (HD) »2«" tvg-logo="https://i.ibb.co/VQLsWDt/HBOPOP.jpg" group-title="? CINE & SERIES ?",C/S• HBO POP (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/148
+#EXTINF:-1 tvg-id="I362.68301.schedulesdirect.org" tvg-name="C/S• HBO POP (HD) »3«" tvg-logo="https://i.ibb.co/VQLsWDt/HBOPOP.jpg" group-title="? CINE & SERIES ?",C/S• HBO POP (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/149
+#EXTINF:-1 tvg-id="I365.80120.schedulesdirect.org" tvg-name="C/S• HBO SIGNATURE (HD) »1«" tvg-logo="https://i.ibb.co/pKfmCx8/HBOSIGNATURE.jpg" group-title="? CINE & SERIES ?",C/S• HBO SIGNATURE (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/150
+#EXTINF:-1 tvg-id="I365.80120.schedulesdirect.org" tvg-name="C/S• HBO SIGNATURE (HD) »2«" tvg-logo="https://i.ibb.co/pKfmCx8/HBOSIGNATURE.jpg" group-title="? CINE & SERIES ?",C/S• HBO SIGNATURE (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/151
+#EXTINF:-1 tvg-id="I365.80120.schedulesdirect.org" tvg-name="C/S• HBO SIGNATURE (HD) »3«" tvg-logo="https://i.ibb.co/pKfmCx8/HBOSIGNATURE.jpg" group-title="? CINE & SERIES ?",C/S• HBO SIGNATURE (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/152
+#EXTINF:-1 tvg-id="I365.80120.schedulesdirect.org" tvg-name="C/S• HBO SIGNATURE (HD) »4«" tvg-logo="https://i.ibb.co/pKfmCx8/HBOSIGNATURE.jpg" group-title="? CINE & SERIES ?",C/S• HBO SIGNATURE (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/153
+#EXTINF:-1 tvg-id="hbo-oeste.mx" tvg-name="C/S• HBO SUBTITULADO (HD) »1«" tvg-logo="https://i.ibb.co/h1QwfKd/HBO.jpg" group-title="? CINE & SERIES ?",C/S• HBO SUBTITULADO (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/154
+#EXTINF:-1 tvg-id="hbo-oeste.mx" tvg-name="C/S• HBO SUBTITULADO (HD) »2«" tvg-logo="https://i.ibb.co/h1QwfKd/HBO.jpg" group-title="? CINE & SERIES ?",C/S• HBO SUBTITULADO (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/155
+#EXTINF:-1 tvg-id="542dtv.cl" tvg-name="C/S• HBO XTREME (HD) »1«" tvg-logo="https://i.ibb.co/K2y2KxG/HBOXTREME.jpg" group-title="? CINE & SERIES ?",C/S• HBO XTREME (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/156
+#EXTINF:-1 tvg-id="542dtv.cl" tvg-name="C/S• HBO XTREME (HD) »2«" tvg-logo="https://i.ibb.co/K2y2KxG/HBOXTREME.jpg" group-title="? CINE & SERIES ?",C/S• HBO XTREME (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/157
+#EXTINF:-1 tvg-id="I366.34887.schedulesdirect.org" tvg-name="C/S• HBO XTREME (HD) »3«" tvg-logo="https://i.ibb.co/K2y2KxG/HBOXTREME.jpg" group-title="? CINE & SERIES ?",C/S• HBO XTREME (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/158
+#EXTINF:-1 tvg-id="202dtv.co" tvg-name="C/S• STAR CHANNEL (HD) »1«" tvg-logo="https://i.ibb.co/WyL4txb/STARCHANEL.jpg" group-title="? CINE & SERIES ?",C/S• STAR CHANNEL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/160
+#EXTINF:-1 tvg-id="202dtv.co" tvg-name="C/S• STAR CHANNEL (HD) »2«" tvg-logo="https://i.ibb.co/WyL4txb/STARCHANEL.jpg" group-title="? CINE & SERIES ?",C/S• STAR CHANNEL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/161
+#EXTINF:-1 tvg-id="202dtv.co" tvg-name="C/S• STAR CHANNEL (HD) »3«" tvg-logo="https://i.ibb.co/WyL4txb/STARCHANEL.jpg" group-title="? CINE & SERIES ?",C/S• STAR CHANNEL (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/162
+#EXTINF:-1 tvg-id="502dtv.cl" tvg-name="C/S• TNT (HD) »1«" tvg-logo="https://i.ibb.co/0q21c8Q/TNT.jpg" group-title="? CINE & SERIES ?",C/S• TNT (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/166
+#EXTINF:-1 tvg-id="502dtv.cl" tvg-name="C/S• TNT (HD) »2«" tvg-logo="https://i.ibb.co/0q21c8Q/TNT.jpg" group-title="? CINE & SERIES ?",C/S• TNT (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/167
+#EXTINF:-1 tvg-id="502dtv.cl" tvg-name="C/S• TNT (HD) »3«" tvg-logo="https://i.ibb.co/0q21c8Q/TNT.jpg" group-title="? CINE & SERIES ?",C/S• TNT (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/168
+#EXTINF:-1 tvg-id="502dtv.cl" tvg-name="C/S• TNT (HD) »4«" tvg-logo="https://i.ibb.co/0q21c8Q/TNT.jpg" group-title="? CINE & SERIES ?",C/S• TNT (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/169
+#EXTINF:-1 tvg-id="213dtv.cl" tvg-name="C/S• TNT SERIES (HD) »1«" tvg-logo="https://i.ibb.co/KqtK9ZQ/TNTSERIES.jpg" group-title="? CINE & SERIES ?",C/S• TNT SERIES (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/170
+#EXTINF:-1 tvg-id="213dtv.cl" tvg-name="C/S• TNT SERIES (HD) »2«" tvg-logo="https://i.ibb.co/KqtK9ZQ/TNTSERIES.jpg" group-title="? CINE & SERIES ?",C/S• TNT SERIES (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/171
+#EXTINF:-1 tvg-id="213dtv.cl" tvg-name="C/S• TNT SERIES (HD) »3«" tvg-logo="https://i.ibb.co/KqtK9ZQ/TNTSERIES.jpg" group-title="? CINE & SERIES ?",C/S• TNT SERIES (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/172
+#EXTINF:-1 tvg-id="1509dtv.cl" tvg-name="C/S• CINEMAX (HD) »1«" tvg-logo="https://i.ibb.co/xjsQJ2P/CINEMAX.jpg" group-title="? CINE & SERIES ?",C/S• CINEMAX (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/173
+#EXTINF:-1 tvg-id="" tvg-name="C/S• A3 CINE (HD) »1«" tvg-logo="https://i.ibb.co/ZLHz3t4/A3S.jpg" group-title="? CINE & SERIES ?",C/S• A3 CINE (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/174
+#EXTINF:-1 tvg-id="214dtv.cl" tvg-name="C/S• A3 SERIES (HD) »1«" tvg-logo="https://i.ibb.co/ZLHz3t4/A3S.jpg" group-title="? CINE & SERIES ?",C/S• A3 SERIES (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/175
+#EXTINF:-1 tvg-id="1509dtv.cl" tvg-name="C/S• CINEMAX (HD) »2«" tvg-logo="https://i.ibb.co/xjsQJ2P/CINEMAX.jpg" group-title="? CINE & SERIES ?",C/S• CINEMAX (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/176
+#EXTINF:-1 tvg-id="1509dtv.cl" tvg-name="C/S• CINEMAX ACTION (HD) »1«" tvg-logo="https://i.ibb.co/5nd7bZP/CINEMAXACTION.jpg" group-title="? CINE & SERIES ?",C/S• CINEMAX ACTION (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/177
+#EXTINF:-1 tvg-id="" tvg-name="C/S• CINEMAX EAST (HD)" tvg-logo="https://i.ibb.co/bz942XZ/CINEMAXHD.jpg" group-title="? CINE & SERIES ?",C/S• CINEMAX EAST (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/178
+#EXTINF:-1 tvg-id="1509dtv.cl" tvg-name="C/S• CINEMAX (HD) »3«" tvg-logo="https://i.ibb.co/bz942XZ/CINEMAXHD.jpg" group-title="? CINE & SERIES ?",C/S• CINEMAX (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/179
+#EXTINF:-1 tvg-id="1509dtv.cl" tvg-name="C/S• CINEMAX (HD) »4«" tvg-logo="https://i.ibb.co/xjsQJ2P/CINEMAX.jpg" group-title="? CINE & SERIES ?",C/S• CINEMAX (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/180
+#EXTINF:-1 tvg-id="de-pelicula-hd.mx" tvg-name="C/S• DE PELÍCULA (HD) »1«" tvg-logo="https://i.ibb.co/y07LGs1/DEPELICULA.jpg" group-title="? CINE & SERIES ?",C/S• DE PELÍCULA (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/181
+#EXTINF:-1 tvg-id="" tvg-name="C/S• DE PELÍCULA CLASICO (HD) »1«" tvg-logo="https://i.ibb.co/Q8tsvCQ/DEPELICULACLASICO.jpg" group-title="? CINE & SERIES ?",C/S• DE PELÍCULA CLASICO (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/182
+#EXTINF:-1 tvg-id="" tvg-name="C/S• DE PELÍCULA PLUS (HD)" tvg-logo="https://i.ibb.co/C1h4VXV/DEPELICULAPLUS.jpg" group-title="? CINE & SERIES ?",C/S• DE PELÍCULA PLUS (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/183
+#EXTINF:-1 tvg-id="" tvg-name="C/S• EURO CHANNEL (HD) »1«" tvg-logo="https://i.ibb.co/CBQWKfh/EUROPACHANNEL.jpg" group-title="? CINE & SERIES ?",C/S• EURO CHANNEL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/184
+#EXTINF:-1 tvg-id="" tvg-name="C/S• EURO CHANNEL (HD) »2«" tvg-logo="https://i.ibb.co/CBQWKfh/EUROPACHANNEL.jpg" group-title="? CINE & SERIES ?",C/S• EURO CHANNEL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/185
+#EXTINF:-1 tvg-id="" tvg-name="C/S• EURO CHANNEL (HD) »3«" tvg-logo="https://i.ibb.co/CBQWKfh/EUROPACHANNEL.jpg" group-title="? CINE & SERIES ?",C/S• EURO CHANNEL (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/186
+#EXTINF:-1 tvg-id="" tvg-name="C/S• EUROPA EUROPA (HD) »1«" tvg-logo="https://i.ibb.co/cCN9PXW/EUROPAEUROPA.jpg" group-title="? CINE & SERIES ?",C/S• EUROPA EUROPA (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/187
+#EXTINF:-1 tvg-id="" tvg-name="C/S• EUROPA EUROPA (HD) »2«" tvg-logo="https://i.ibb.co/cCN9PXW/EUROPAEUROPA.jpg" group-title="? CINE & SERIES ?",C/S• EUROPA EUROPA (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/188
+#EXTINF:-1 tvg-id="" tvg-name="C/S• INDIE PLEX (HD)" tvg-logo="https://i.ibb.co/M9tCXd1/INDIEPLEX.jpg" group-title="? CINE & SERIES ?",C/S• INDIE PLEX (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/189
+#EXTINF:-1 tvg-id="" tvg-name="C/S• OUTERMAX (HD)" tvg-logo="https://i.ibb.co/FKTb7Lf/MOVIEMAX.jpg" group-title="? CINE & SERIES ?",C/S• OUTERMAX (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/190
+#EXTINF:-1 tvg-id="" tvg-name="C/S• PARAMOUNT CHANNEL (HD) »1«" tvg-logo="https://i.ibb.co/CwFwNXY/PARAMOUNT.jpg" group-title="? CINE & SERIES ?",C/S• PARAMOUNT CHANNEL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/191
+#EXTINF:-1 tvg-id="" tvg-name="C/S• PARAMOUNT CHANNEL (HD) »2«" tvg-logo="https://i.ibb.co/CwFwNXY/PARAMOUNT.jpg" group-title="? CINE & SERIES ?",C/S• PARAMOUNT CHANNEL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/192
+#EXTINF:-1 tvg-id="" tvg-name="C/S• PARAMOUNT CHANNEL (HD) »3«" tvg-logo="https://i.ibb.co/CwFwNXY/PARAMOUNT.jpg" group-title="? CINE & SERIES ?",C/S• PARAMOUNT CHANNEL (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/193
+#EXTINF:-1 tvg-id="" tvg-name="C/S• PARAMOUNT NETWORK (HD) »1«" tvg-logo="https://i.ibb.co/CwFwNXY/PARAMOUNT.jpg" group-title="? CINE & SERIES ?",C/S• PARAMOUNT NETWORK (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/194
+#EXTINF:-1 tvg-id="" tvg-name="C/S• PARAMOUNT NETWORK (HD) »2«" tvg-logo="https://i.ibb.co/CwFwNXY/PARAMOUNT.jpg" group-title="? CINE & SERIES ?",C/S• PARAMOUNT NETWORK (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/195
+#EXTINF:-1 tvg-id="" tvg-name="C/S• SHOWTIME EAST (HD) »1«" tvg-logo="https://i.ibb.co/D8Kkz3d/SHOWTIMEEAST.jpg" group-title="? CINE & SERIES ?",C/S• SHOWTIME EAST (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/196
+#EXTINF:-1 tvg-id="" tvg-name="C/S• SHOWTIME EAST (HD) »2«" tvg-logo="https://i.ibb.co/cT3Pf4w/SHOWTIME.jpg" group-title="? CINE & SERIES ?",C/S• SHOWTIME EAST (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/197
+#EXTINF:-1 tvg-id="" tvg-name="CINE: SHOWTIME WEST??" tvg-logo="https://i.ibb.co/9nJLHQD/SHOWTIMEWEST.jpg" group-title="? CINE & SERIES ?",CINE: SHOWTIME WEST??
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/198
+#EXTINF:-1 tvg-id="" tvg-name="C/S• SONY (HD) »1«" tvg-logo="https://i.ibb.co/r7GXJms/SONYCHANNEL.jpg" group-title="? CINE & SERIES ?",C/S• SONY (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/199
+#EXTINF:-1 tvg-id="" tvg-name="C/S• SONY (HD) »2«" tvg-logo="https://i.ibb.co/r7GXJms/SONYCHANNEL.jpg" group-title="? CINE & SERIES ?",C/S• SONY (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/200
+#EXTINF:-1 tvg-id="" tvg-name="C/S• SONY (HD) »3«" tvg-logo="https://i.ibb.co/r7GXJms/SONYCHANNEL.jpg" group-title="? CINE & SERIES ?",C/S• SONY (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/201
+#EXTINF:-1 tvg-id="" tvg-name="C/S• SPACE (HD) »1«" tvg-logo="https://i.ibb.co/VmrGxxp/SPACE.jpg" group-title="? CINE & SERIES ?",C/S• SPACE (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/202
+#EXTINF:-1 tvg-id="" tvg-name="C/S• SPACE (HD) »2«" tvg-logo="https://i.ibb.co/VmrGxxp/SPACE.jpg" group-title="? CINE & SERIES ?",C/S• SPACE (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/203
+#EXTINF:-1 tvg-id="" tvg-name="C/S• SPACE (HD) »3«" tvg-logo="https://i.ibb.co/VmrGxxp/SPACE.jpg" group-title="? CINE & SERIES ?",C/S• SPACE (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/204
+#EXTINF:-1 tvg-id="" tvg-name="C/S• SPACE (HD) »4«" tvg-logo="https://i.ibb.co/VmrGxxp/SPACE.jpg" group-title="? CINE & SERIES ?",C/S• SPACE (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/205
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STARZ CINEMA (HD)" tvg-logo="https://static.epg.best/us/StarzCinema.us.png" group-title="? CINE & SERIES ?",C/S• STARZ CINEMA (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/206
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STARZ COMEDY (HD)" tvg-logo="https://static.epg.best/us/StarzComedy.us.png" group-title="? CINE & SERIES ?",C/S• STARZ COMEDY (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/207
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STARZ EAST (HD)" tvg-logo="https://static.epg.best/us/Starz.us.png" group-title="? CINE & SERIES ?",C/S• STARZ EAST (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/208
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STARZ EDGE (HD)" tvg-logo="https://static.epg.best/us/StarzEdge.us.png" group-title="? CINE & SERIES ?",C/S• STARZ EDGE (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/209
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STARZ ENCORE BLACK (HD)" tvg-logo="" group-title="? CINE & SERIES ?",C/S• STARZ ENCORE BLACK (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/210
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STARZ ENCORE CLASSIC (HD)" tvg-logo="https://static.epg.best/us/StarzEncoreClassics.us.png" group-title="? CINE & SERIES ?",C/S• STARZ ENCORE CLASSIC (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/211
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STARZ ENCORE FAMILY (HD)" tvg-logo="https://static.epg.best/us/StarzEncoreFamily.us.png" group-title="? CINE & SERIES ?",C/S• STARZ ENCORE FAMILY (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/212
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STARZ ENCORE (HD)" tvg-logo="" group-title="? CINE & SERIES ?",C/S• STARZ ENCORE (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/213
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STARZ ENCORE SUSPENSE (HD)" tvg-logo="https://static.epg.best/us/StarzEncoreSuspense.us.png" group-title="? CINE & SERIES ?",C/S• STARZ ENCORE SUSPENSE (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/214
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STARZ ENCORE WESTERN (HD)" tvg-logo="https://static.epg.best/us/StarzEncoreWesterns.us.png" group-title="? CINE & SERIES ?",C/S• STARZ ENCORE WESTERN (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/215
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STARZ (HD)" tvg-logo="" group-title="? CINE & SERIES ?",C/S• STARZ (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/216
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STARZ WEST (HD)" tvg-logo="https://static.epg.best/us/StarzWest.us.png" group-title="? CINE & SERIES ?",C/S• STARZ WEST (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/217
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STUDIO UNIVERSAL (HD) »1«" tvg-logo="https://i.ibb.co/s1QDFQ9/STUDIOUNIVERSAL.jpg" group-title="? CINE & SERIES ?",C/S• STUDIO UNIVERSAL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/218
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STUDIO UNIVERSAL (HD) »2«" tvg-logo="https://i.ibb.co/s1QDFQ9/STUDIOUNIVERSAL.jpg" group-title="? CINE & SERIES ?",C/S• STUDIO UNIVERSAL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/219
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STUDIO UNIVERSAL (HD) »3«" tvg-logo="https://i.ibb.co/s1QDFQ9/STUDIOUNIVERSAL.jpg" group-title="? CINE & SERIES ?",C/S• STUDIO UNIVERSAL (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/220
+#EXTINF:-1 tvg-id="" tvg-name="C/S• STUDIO UNIVERSAL (HD) »4«" tvg-logo="https://i.ibb.co/s1QDFQ9/STUDIOUNIVERSAL.jpg" group-title="? CINE & SERIES ?",C/S• STUDIO UNIVERSAL (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/221
+#EXTINF:-1 tvg-id="" tvg-name="C/S• SYFY (HD) »1«" tvg-logo="" group-title="? CINE & SERIES ?",C/S• SYFY (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/222
+#EXTINF:-1 tvg-id="" tvg-name="C/S• SYFY (HD) »2«" tvg-logo="" group-title="? CINE & SERIES ?",C/S• SYFY (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/223
+#EXTINF:-1 tvg-id="" tvg-name="C/S• SYFY (HD) »3«" tvg-logo="" group-title="? CINE & SERIES ?",C/S• SYFY (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/224
+#EXTINF:-1 tvg-id="" tvg-name="C/S• SYFY (HD) »4«" tvg-logo="" group-title="? CINE & SERIES ?",C/S• SYFY (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/225
+#EXTINF:-1 tvg-id="" tvg-name="C/S• TNT NOVELAS (HD) »1«" tvg-logo="https://i.ibb.co/kHp2Q54/Logo-TNT-Novelas.png" group-title="? CINE & SERIES ?",C/S• TNT NOVELAS (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/226
+#EXTINF:-1 tvg-id="" tvg-name="C/S• TNT NOVELAS (HD) »2«" tvg-logo="https://i.ibb.co/kHp2Q54/Logo-TNT-Novelas.png" group-title="? CINE & SERIES ?",C/S• TNT NOVELAS (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/227
+#EXTINF:-1 tvg-id="" tvg-name="C/S• TNT NOVELAS (HD) »3«" tvg-logo="https://i.ibb.co/kHp2Q54/Logo-TNT-Novelas.png" group-title="? CINE & SERIES ?",C/S• TNT NOVELAS (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/228
+#EXTINF:-1 tvg-id="" tvg-name="C/S• TCM (HD) »1«" tvg-logo="https://i.ibb.co/71Ltk90/TCM.jpg" group-title="? CINE & SERIES ?",C/S• TCM (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/229
+#EXTINF:-1 tvg-id="" tvg-name="C/S• TCM (HD) »2«" tvg-logo="https://i.ibb.co/71Ltk90/TCM.jpg" group-title="? CINE & SERIES ?",C/S• TCM (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/230
+#EXTINF:-1 tvg-id="" tvg-name="C/S• TCM (HD) »3«" tvg-logo="https://i.ibb.co/71Ltk90/TCM.jpg" group-title="? CINE & SERIES ?",C/S• TCM (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/231
+#EXTINF:-1 tvg-id="" tvg-name="C/S• UNIVERSAL CHANNEL (HD) »1«" tvg-logo="https://i.ibb.co/kqgm3p7/UNIVERSALCHANNEL.jpg" group-title="? CINE & SERIES ?",C/S• UNIVERSAL CHANNEL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/232
+#EXTINF:-1 tvg-id="" tvg-name="C/S• UNIVERSAL CHANNEL (HD) »2«" tvg-logo="https://i.ibb.co/kqgm3p7/UNIVERSALCHANNEL.jpg" group-title="? CINE & SERIES ?",C/S• UNIVERSAL CHANNEL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/233
+#EXTINF:-1 tvg-id="" tvg-name="C/S• UNIVERSAL CHANNEL (HD) »3«" tvg-logo="https://i.ibb.co/kqgm3p7/UNIVERSALCHANNEL.jpg" group-title="? CINE & SERIES ?",C/S• UNIVERSAL CHANNEL (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/234
+#EXTINF:-1 tvg-id="" tvg-name="C/S• WARNER CHANNEL (HD) »1«" tvg-logo="https://i.ibb.co/vJrZD2P/WARNERTV.jpg" group-title="? CINE & SERIES ?",C/S• WARNER CHANNEL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/235
+#EXTINF:-1 tvg-id="" tvg-name="C/S• WARNER CHANNEL (HD) »2«" tvg-logo="https://i.ibb.co/vJrZD2P/WARNERTV.jpg" group-title="? CINE & SERIES ?",C/S• WARNER CHANNEL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/236
+#EXTINF:-1 tvg-id="" tvg-name="C/S• WARNER CHANNEL (HD) »3«" tvg-logo="https://i.ibb.co/vJrZD2P/WARNERTV.jpg" group-title="? CINE & SERIES ?",C/S• WARNER CHANNEL (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/237
+#EXTINF:-1 tvg-id="" tvg-name="C/S• WARNER CHANNEL (HD) »4«" tvg-logo="https://i.ibb.co/vJrZD2P/WARNERTV.jpg" group-title="? CINE & SERIES ?",C/S• WARNER CHANNEL (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/238
+#EXTINF:-1 tvg-id="" tvg-name="C/S• RETROPLEX (HD)" tvg-logo="https://i.ibb.co/Hnz73Y5/RETROPLEX.jpg" group-title="? CINE & SERIES ?",C/S• RETROPLEX (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/239
+#EXTINF:-1 tvg-id="" tvg-name="C/S• I-SAT (HD) »1«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/I.Sat_logo.svg/1200px-I.Sat_logo.svg.png" group-title="? CINE & SERIES ?",C/S• I-SAT (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/240
+#EXTINF:-1 tvg-id="" tvg-name="C/S• I-SAT (HD) »2«" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/I.Sat_logo.svg/1200px-I.Sat_logo.svg.png" group-title="? CINE & SERIES ?",C/S• I-SAT (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/241
+#EXTINF:-1 tvg-id="" tvg-name="C/S• COMEDY CENTRAL (HD) »1«" tvg-logo="https://i.ibb.co/41LYG9M/COMEDY-CENTRAL.jpg" group-title="? CINE & SERIES ?",C/S• COMEDY CENTRAL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/242
+#EXTINF:-1 tvg-id="" tvg-name="CUL• EL GOURMET (HD) »1«" tvg-logo="https://i.postimg.cc/JnjNXCSG/Elgourmet-logonuevo.png" group-title="? CULTURA ?",CUL• EL GOURMET (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/427
+#EXTINF:-1 tvg-id="" tvg-name="CUL• EL GOURMET (HD) »2«" tvg-logo="https://i.postimg.cc/JnjNXCSG/Elgourmet-logonuevo.png" group-title="? CULTURA ?",CUL• EL GOURMET (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/428
+#EXTINF:-1 tvg-id="" tvg-name="CUL• TLC (HD) »1«" tvg-logo="https://i.postimg.cc/05wkp2tt/622f4615ae7f8f3715381b48.png" group-title="? CULTURA ?",CUL• TLC (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/447
+#EXTINF:-1 tvg-id="" tvg-name="CUL• TLC (HD) »2«" tvg-logo="https://i.postimg.cc/05wkp2tt/622f4615ae7f8f3715381b48.png" group-title="? CULTURA ?",CUL• TLC (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/448
+#EXTINF:-1 tvg-id="" tvg-name="CUL• TLC (HD) »3«" tvg-logo="https://i.postimg.cc/05wkp2tt/622f4615ae7f8f3715381b48.png" group-title="? CULTURA ?",CUL• TLC (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/449
+#EXTINF:-1 tvg-id="" tvg-name="CUL• ANIMAL PLANET (HD) »1«" tvg-logo="https://i.postimg.cc/6prPLFR4/2018-Animal-Planet-logo.png" group-title="? CULTURA ?",CUL• ANIMAL PLANET (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/402
+#EXTINF:-1 tvg-id="" tvg-name="CUL• ANIMAL PLANET (HD) »2«" tvg-logo="https://i.postimg.cc/6prPLFR4/2018-Animal-Planet-logo.png" group-title="? CULTURA ?",CUL• ANIMAL PLANET (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/403
+#EXTINF:-1 tvg-id="" tvg-name="CUL• ANIMAL PLANET (HD) »3«" tvg-logo="https://i.postimg.cc/6prPLFR4/2018-Animal-Planet-logo.png" group-title="? CULTURA ?",CUL• ANIMAL PLANET (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/404
+#EXTINF:-1 tvg-id="" tvg-name="CUL• ANIMAL PLANET (HD) »4«" tvg-logo="https://i.postimg.cc/6prPLFR4/2018-Animal-Planet-logo.png" group-title="? CULTURA ?",CUL• ANIMAL PLANET (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/405
+#EXTINF:-1 tvg-id="" tvg-name="CUL• HISTORY CHANNEL (HD) »1«" tvg-logo="https://i.postimg.cc/wB83mRzQ/toppng-com-svg-history-channel-logo-835x768.png" group-title="? CULTURA ?",CUL• HISTORY CHANNEL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/431
+#EXTINF:-1 tvg-id="" tvg-name="CUL• HISTORY CHANNEL (HD) »2«" tvg-logo="https://i.postimg.cc/wB83mRzQ/toppng-com-svg-history-channel-logo-835x768.png" group-title="? CULTURA ?",CUL• HISTORY CHANNEL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/432
+#EXTINF:-1 tvg-id="" tvg-name="CUL• HISTORY CHANNEL (HD) »3«" tvg-logo="https://i.postimg.cc/wB83mRzQ/toppng-com-svg-history-channel-logo-835x768.png" group-title="? CULTURA ?",CUL• HISTORY CHANNEL (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/433
+#EXTINF:-1 tvg-id="" tvg-name="CUL• HISTORY CHANNEL (HD) »4«" tvg-logo="https://i.postimg.cc/wB83mRzQ/toppng-com-svg-history-channel-logo-835x768.png" group-title="? CULTURA ?",CUL• HISTORY CHANNEL (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/434
+#EXTINF:-1 tvg-id="" tvg-name="CUL• HISTORY CHANNEL (HD) »5«" tvg-logo="https://i.postimg.cc/wB83mRzQ/toppng-com-svg-history-channel-logo-835x768.png" group-title="? CULTURA ?",CUL• HISTORY CHANNEL (HD) »5«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/435
+#EXTINF:-1 tvg-id="" tvg-name="CUL• H2 (HD) »1«" tvg-logo="https://i.postimg.cc/3RhyP4bx/pngwing-com.png" group-title="? CULTURA ?",CUL• H2 (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/429
+#EXTINF:-1 tvg-id="" tvg-name="CUL• H2 (HD) »2«" tvg-logo="https://i.postimg.cc/3RhyP4bx/pngwing-com.png" group-title="? CULTURA ?",CUL• H2 (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/430
+#EXTINF:-1 tvg-id="" tvg-name="CUL• NAT GEO WILD (HD) »1«" tvg-logo="https://i.postimg.cc/wvt6469j/Nat-Geo-Wild-logo.png" group-title="? CULTURA ?",CUL• NAT GEO WILD (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/442
+#EXTINF:-1 tvg-id="" tvg-name="CUL• NAT GEO WILD (HD) »2«" tvg-logo="https://i.postimg.cc/wvt6469j/Nat-Geo-Wild-logo.png" group-title="? CULTURA ?",CUL• NAT GEO WILD (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/443
+#EXTINF:-1 tvg-id="" tvg-name="CUL• NAT GEO (HD) »1«" tvg-logo="https://i.postimg.cc/mkF0CkB7/kisspng-logo-national-geographic-society-television-channe-morgan-freeman-revelations-entertainment.png" group-title="? CULTURA ?",CUL• NAT GEO (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/440
+#EXTINF:-1 tvg-id="" tvg-name="CUL• NAT GEO (HD) »2«" tvg-logo="https://i.postimg.cc/mkF0CkB7/kisspng-logo-national-geographic-society-television-channe-morgan-freeman-revelations-entertainment.png" group-title="? CULTURA ?",CUL• NAT GEO (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/441
+#EXTINF:-1 tvg-id="" tvg-name="CUL• NAT GEO (HD) »3«" tvg-logo="https://i.postimg.cc/mkF0CkB7/kisspng-logo-national-geographic-society-television-channe-morgan-freeman-revelations-entertainment.png" group-title="? CULTURA ?",CUL• NAT GEO (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/444
+#EXTINF:-1 tvg-id="" tvg-name="CUL• NAT GEO (HD) »4«" tvg-logo="https://i.postimg.cc/mkF0CkB7/kisspng-logo-national-geographic-society-television-channe-morgan-freeman-revelations-entertainment.png" group-title="? CULTURA ?",CUL• NAT GEO (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/445
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY CIVILIZATION (HD)" tvg-logo="https://i.postimg.cc/m2DMS9HY/Discovery-Civilization-logo-svg.png" group-title="? CULTURA ?",CUL• DISCOVERY CIVILIZATION (HD)
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/409
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY THEATER (HD) »1«" tvg-logo="https://i.postimg.cc/52mXdNL4/20171215033423-2015-Discovery-theater-HD-logo.png" group-title="? CULTURA ?",CUL• DISCOVERY THEATER (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/418
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY THEATER (HD) »2«" tvg-logo="https://i.postimg.cc/52mXdNL4/20171215033423-2015-Discovery-theater-HD-logo.png" group-title="? CULTURA ?",CUL• DISCOVERY THEATER (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/419
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY CHANNEL (HD) »1«" tvg-logo="https://i.postimg.cc/kMWhdk11/discovery-channel-logo-0.png" group-title="? CULTURA ?",CUL• DISCOVERY CHANNEL (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/406
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY CHANNEL (HD) »2«" tvg-logo="https://i.postimg.cc/kMWhdk11/discovery-channel-logo-0.png" group-title="? CULTURA ?",CUL• DISCOVERY CHANNEL (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/407
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY CHANNEL (HD) »3«" tvg-logo="https://i.postimg.cc/kMWhdk11/discovery-channel-logo-0.png" group-title="? CULTURA ?",CUL• DISCOVERY CHANNEL (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/408
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY TURBO (HD) »1«" tvg-logo="https://i.postimg.cc/rpQgmTXc/kisspng-discovery-turbo-television-channel-discovery-chann-5ae242c2a7be57-7776958815247776666871.png" group-title="? CULTURA ?",CUL• DISCOVERY TURBO (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/420
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY TURBO (HD) »2«" tvg-logo="https://i.postimg.cc/rpQgmTXc/kisspng-discovery-turbo-television-channel-discovery-chann-5ae242c2a7be57-7776958815247776666871.png" group-title="? CULTURA ?",CUL• DISCOVERY TURBO (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/421
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY TURBO (HD) »3«" tvg-logo="https://i.postimg.cc/rpQgmTXc/kisspng-discovery-turbo-television-channel-discovery-chann-5ae242c2a7be57-7776958815247776666871.png" group-title="? CULTURA ?",CUL• DISCOVERY TURBO (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/422
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY WORLD (HD) »1«" tvg-logo="https://i.postimg.cc/bNc54zqF/World-Discovery-HD-logo.png" group-title="? CULTURA ?",CUL• DISCOVERY WORLD (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/423
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY WORLD (HD) »2«" tvg-logo="https://i.postimg.cc/bNc54zqF/World-Discovery-HD-logo.png" group-title="? CULTURA ?",CUL• DISCOVERY WORLD (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/424
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY WORLD (HD) »3«" tvg-logo="https://i.postimg.cc/bNc54zqF/World-Discovery-HD-logo.png" group-title="? CULTURA ?",CUL• DISCOVERY WORLD (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/425
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY INVESTIGATION (HD) »1«" tvg-logo="https://i.postimg.cc/y898s6Rg/ID-Investiga-o-Discovery.png" group-title="? CULTURA ?",CUL• DISCOVERY INVESTIGATION (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/437
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY INVESTIGATION (HD) »2«" tvg-logo="https://i.postimg.cc/y898s6Rg/ID-Investiga-o-Discovery.png" group-title="? CULTURA ?",CUL• DISCOVERY INVESTIGATION (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/438
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY INVESTIGATION (HD) »3«" tvg-logo="https://i.postimg.cc/y898s6Rg/ID-Investiga-o-Discovery.png" group-title="? CULTURA ?",CUL• DISCOVERY INVESTIGATION (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/439
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY H&H (HD) »1«" tvg-logo="https://i.postimg.cc/mrQFrNvs/discovery-home-and-health-logo.png" group-title="? CULTURA ?",CUL• DISCOVERY H&H (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/410
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY H&H (HD) »2«" tvg-logo="https://i.postimg.cc/mrQFrNvs/discovery-home-and-health-logo.png" group-title="? CULTURA ?",CUL• DISCOVERY H&H (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/411
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY H&H (HD) »3«" tvg-logo="https://i.postimg.cc/mrQFrNvs/discovery-home-and-health-logo.png" group-title="? CULTURA ?",CUL• DISCOVERY H&H (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/412
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY H&H (HD) »4«" tvg-logo="https://i.postimg.cc/mrQFrNvs/discovery-home-and-health-logo.png" group-title="? CULTURA ?",CUL• DISCOVERY H&H (HD) »4«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/413
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY SCIENCE (HD) »1«" tvg-logo="https://i.postimg.cc/rsbpjKBj/640px-Discovery-science-new-logo-2017.png" group-title="? CULTURA ?",CUL• DISCOVERY SCIENCE (HD) »1«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/414
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY SCIENCE (HD) »2«" tvg-logo="https://i.postimg.cc/rsbpjKBj/640px-Discovery-science-new-logo-2017.png" group-title="? CULTURA ?",CUL• DISCOVERY SCIENCE (HD) »2«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/415
+#EXTINF:-1 tvg-id="" tvg-name="CUL• DISCOVERY SCIENCE (HD) »3«" tvg-logo="https://i.postimg.cc/rsbpjKBj/640px-Discovery-science-new-logo-2017.png" group-title="? CULTURA ?",CUL• DISCOVERY SCIENCE (HD) »3«
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/416
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - 13 Max HD" tvg-logo="https://i.ytimg.com/vi/2MFLdAw56JM/hqdefault.jpg" group-title="? ARGENTINA ?",Argentina - 13 Max HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/15812
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - A24 HD" tvg-logo="http://daleplay.biz:8080/images/3fb4b45bc5f06090450f341eca168a61.png" group-title="? ARGENTINA ?",Argentina - A24 HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/15813
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - America FHD" tvg-logo="http://daleplay.biz:8080/images/4fdff5332de9c642a9b50c6aa75935d6.png" group-title="? ARGENTINA ?",Argentina - America FHD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/15814
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - America HD" tvg-logo="http://daleplay.biz:8080/images/4fdff5332de9c642a9b50c6aa75935d6.png" group-title="? ARGENTINA ?",Argentina - America HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/15815
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - Argentinisima SD" tvg-logo="http://daleplay.biz:8080/images/91d483e7381c1418034d3e1db8b74f9d.png" group-title="? ARGENTINA ?",Argentina - Argentinisima SD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/15816
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - C5N SD" tvg-logo="http://daleplay.biz:8080/images/bfa0e2b6f1134e36360a1261eee7eb9c.png" group-title="? ARGENTINA ?",Argentina - C5N SD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/15817
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - Canal 26 HD" tvg-logo="http://daleplay.biz:8080/images/98fbdf39bd78e3d90dc6d335e3956bc9.png" group-title="? ARGENTINA ?",Argentina - Canal 26 HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/15840
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - CineAR HD" tvg-logo="http://daleplay.biz:8080/images/32bf639f3625948d561d828128ff4081.png" group-title="? ARGENTINA ?",Argentina - CineAR HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/15856
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - Cronica TV SD" tvg-logo="http://daleplay.biz:8080/images/ffed5e1532773451305c8a07b180d1d5.png" group-title="? ARGENTINA ?",Argentina - Cronica TV SD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/15857
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - El Nueve HD" tvg-logo="http://daleplay.biz:8080/images/f56e446755ef85cafd3d7f68c619b2d2.png" group-title="? ARGENTINA ?",Argentina - El Nueve HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/15881
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - El Trece HD" tvg-logo="http://daleplay.biz:8080/images/65759551abad6cb24ee8e410036cb72e.png" group-title="? ARGENTINA ?",Argentina - El Trece HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/15905
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - El Trece SD" tvg-logo="http://daleplay.biz:8080/images/65759551abad6cb24ee8e410036cb72e.png" group-title="? ARGENTINA ?",Argentina - El Trece SD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/16158
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - TV Publica FHD" tvg-logo="http://daleplay.biz:8080/images/78c7c06a9abed64d546c2a3e65236269.png" group-title="? ARGENTINA ?",Argentina - TV Publica FHD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/16159
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - TV Publica HD" tvg-logo="http://daleplay.biz:8080/images/78c7c06a9abed64d546c2a3e65236269.png" group-title="? ARGENTINA ?",Argentina - TV Publica HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/16160
+#EXTINF:-1 tvg-id="" tvg-name="Argentina - Fox Sports Premium HQ." tvg-logo="https://i.ibb.co/Hh0F9D6/FOXSPORTSPREMIUM.jpg" group-title="? ARGENTINA ?",Argentina - Fox Sports Premium HQ.
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/16161
+#EXTINF:-1 tvg-id="" tvg-name="AR | TN" tvg-logo="https://yt3.ggpht.com/a/AGF-l7_ijGDo3iLYPot57Ah1zN_cGizSL0fJu5A31w=s900-c-k-c0xffffffff-no-rj-mo" group-title="? ARGENTINA ?",AR | TN
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/16240
+#EXTINF:-1 tvg-id="" tvg-name="ARG: TN HD" tvg-logo="https://cl.images.search.yahoo.com/search/images;_ylt=AwrFQ6uzhphkNX0zo_xjfgx.;_ylu=Y29sbwNiZjEEcG9zAzEEdnRpZAMEc2VjA3BpdnM-?p=canal+TN&fr2=piv-web&type=E210CL885G0&fr=mcafee#id=9&iurl=https%3A%2F%2Fwww.ipuntotv.com%2FIMAGES%2FTN%2520logo%2520nuevo.png&action=click" group-title="? ARGENTINA ?",ARG: TN HD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/16397
+#EXTINF:-1 tvg-id="" tvg-name="ARG: TN SD" tvg-logo="https://cl.images.search.yahoo.com/search/images;_ylt=AwrFQ6uzhphkNX0zo_xjfgx.;_ylu=Y29sbwNiZjEEcG9zAzEEdnRpZAMEc2VjA3BpdnM-?p=canal+TN&fr2=piv-web&type=E210CL885G0&fr=mcafee#id=9&iurl=https%3A%2F%2Fwww.ipuntotv.com%2FIMAGES%2FTN%2520logo%2520nuevo.png&action=click" group-title="? ARGENTINA ?",ARG: TN SD
+http://canal-pro.xyz:8080/920112378tv/k45vbe3/16477
